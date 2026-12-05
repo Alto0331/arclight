@@ -1,7 +1,7 @@
 # ARCLIGHT
 
-FPS d'arène nerveux, de nuit, dans une ville cyberpunk : katana, grappin, glissade, dash, revolver à bobine, slam qui laisse un cratère.
-Modes : **Chacun pour soi**, **2 contre 2**, **Entraînement** et **Multijoueur en ligne**.
+FPS d'arène nerveux, de nuit, dans une ville cyberpunk ou des ruines désertiques : katana, grappin, glissade, dash, revolver à bobine, slam qui laisse un cratère, ragdolls à la mort.
+Modes : **Chacun pour soi**, **2 contre 2**, **Capture du drapeau**, **Entraînement** et **Multijoueur en ligne**.
 
 > Bêta de bêta : le jeu change vite. Ce dépôt ne contient **que les téléchargements** (onglet *Releases*), pas le code source.
 
